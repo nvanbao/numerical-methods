@@ -1,5 +1,7 @@
 # numerical-methods
 
+![Tests](https://github.com/nvanbao/numerical-methods/actions/workflows/tests.yml/badge.svg)
+
 Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
 
 ## Đã có
@@ -41,4 +43,4 @@ Giải hệ 3 phương trình bằng khử Gauss: nghiệm [2.0, 3.0, -1.0]
     python euler.py
 
 ## Yêu cầu
-- Python 3.8+
+- Python 3.9+
