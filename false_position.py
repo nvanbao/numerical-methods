@@ -22,3 +22,10 @@ def false_position(f, a, b, tol=1e-6, max_iter=100):
         else:
             a, fa = c, fc
     return c, max_iter
+
+
+if __name__ == "__main__":
+    f = lambda x: x**3 - x - 2
+    root, iters = false_position(f, 1, 2)
+    print(f"Nghiệm: {root:.6f} sau {iters} lần lặp")
+    print(f"f(nghiệm) = {f(root):.2e}")
