@@ -5,3 +5,15 @@ def fit_line(xs, ys):
         raise ValueError("xs và ys phải cùng độ dài")
     if n < 2:
         raise ValueError("Cần ít nhất 2 điểm")
+    mean_x = sum(xs) / n
+    mean_y = sum(ys) / n
+    sxx = sum((x - mean_x) ** 2 for x in xs)
+    if sxx == 0:
+        raise ValueError("Các giá trị x không được giống hệt nhau")
+    sxy = sum((x - mean_x) * (y - mean_y) for x, y in zip(xs, ys))
+    a = sxy / sxx
+    b = mean_y - a * mean_x
+    ss_tot = sum((y - mean_y) ** 2 for y in ys)
+    ss_res = sum((y - (a * x + b)) ** 2 for x, y in zip(xs, ys))
+    r2 = 1.0 if ss_tot == 0 else 1 - ss_res / ss_tot
+    return a, b, r2
