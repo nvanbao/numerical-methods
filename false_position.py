@@ -4,3 +4,21 @@ def false_position(f, a, b, tol=1e-6, max_iter=100):
         raise ValueError("Cần a < b")
     if tol <= 0:
         raise ValueError("tol phải dương")
+    fa, fb = f(a), f(b)
+    if fa * fb > 0:
+        raise ValueError("f(a) và f(b) phải trái dấu")
+    if fa == 0:
+        return a, 0
+    if fb == 0:
+        return b, 0
+    c = a
+    for i in range(1, max_iter + 1):
+        c = (a * fb - b * fa) / (fb - fa)
+        fc = f(c)
+        if abs(fc) < tol:
+            return c, i
+        if fa * fc < 0:
+            b, fb = c, fc
+        else:
+            a, fa = c, fc
+    return c, max_iter
