@@ -11,6 +11,8 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
 - Khử Gauss giải hệ phương trình tuyến tính (`gauss.py`)
 - Quy tắc hình thang tính tích phân (`trapezoid.py`)
 - Runge-Kutta bậc 4 giải phương trình vi phân (`rk4.py`)
+- Phương pháp vị trí sai tìm nghiệm (`false_position.py`)
+- Hồi quy tuyến tính bằng bình phương tối thiểu (`least_squares.py`)
 ## Cách chạy
 
     python bisection.py
@@ -19,6 +21,8 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
     python gauss.py
     python trapezoid.py
     python rk4.py
+    python false_position.py
+    python least_squares.py
 ## Kết quả mẫu
 
 Giải x³ - x - 2 = 0, nghiệm khoảng 1.521380:
