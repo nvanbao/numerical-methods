@@ -17,3 +17,10 @@ def fit_line(xs, ys):
     ss_res = sum((y - (a * x + b)) ** 2 for x, y in zip(xs, ys))
     r2 = 1.0 if ss_tot == 0 else 1 - ss_res / ss_tot
     return a, b, r2
+
+
+if __name__ == "__main__":
+    xs = [1, 2, 3, 4, 5]
+    ys = [2.2, 2.8, 3.6, 4.5, 5.1]
+    a, b, r2 = fit_line(xs, ys)
+    print(f"y = {a:.4f}x + {b:.4f}  (R^2 = {r2:.4f})")
