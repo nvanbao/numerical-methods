@@ -13,6 +13,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
 - Runge-Kutta bậc 4 giải phương trình vi phân (`rk4.py`)
 - Phương pháp vị trí sai tìm nghiệm (`false_position.py`)
 - Hồi quy tuyến tính bằng bình phương tối thiểu (`least_squares.py`)
+- Phương pháp lặp Jacobi giải hệ phương trình tuyến tính (`jacobi.py`)
 ## Cách chạy
 
     python bisection.py
@@ -23,6 +24,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
     python rk4.py
     python false_position.py
     python least_squares.py
+    python jacobi.py
 ## Kết quả mẫu
 
 Giải x³ - x - 2 = 0, nghiệm khoảng 1.521380:
