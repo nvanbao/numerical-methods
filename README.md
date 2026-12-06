@@ -14,6 +14,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
 - Phương pháp vị trí sai tìm nghiệm (`false_position.py`)
 - Hồi quy tuyến tính bằng bình phương tối thiểu (`least_squares.py`)
 - Phương pháp lặp Jacobi giải hệ phương trình tuyến tính (`jacobi.py`)
+- Tích phân số bằng phương pháp Romberg (`romberg.py`)
 ## Cách chạy
 
     python bisection.py
@@ -25,6 +26,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
     python false_position.py
     python least_squares.py
     python jacobi.py
+    python romberg.py
 ## Kết quả mẫu
 
 Giải x³ - x - 2 = 0, nghiệm khoảng 1.521380:
