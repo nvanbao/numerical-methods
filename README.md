@@ -17,6 +17,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
 - Tích phân số bằng phương pháp Romberg (`romberg.py`)
 - Phương pháp lặp Gauss-Seidel giải hệ phương trình tuyến tính (`gauss_seidel.py`)
 - Phương pháp dây cung tìm nghiệm (`secant.py`)
+- Phân rã LU giải hệ phương trình tuyến tính (`lu_decomposition.py`)
 ## Cách chạy
 
     python bisection.py
@@ -31,6 +32,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
     python romberg.py
     python gauss_seidel.py
     python secant.py
+    python lu_decomposition.py
 ## Kết quả mẫu
 
 Giải x³ - x - 2 = 0, nghiệm khoảng 1.521380:
