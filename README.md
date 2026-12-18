@@ -21,6 +21,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
 - Quy tắc Simpson 3/8 tính tích phân (`simpson38.py`)
 - Quy tắc điểm giữa tính tích phân (`midpoint.py`)
 - Nội suy Newton sai phân chia (`newton_divided_diff.py`)
+- Phương pháp lặp điểm bất động (`fixed_point.py`)
 ## Cách chạy
 
     python bisection.py
@@ -39,6 +40,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
     python simpson38.py
     python midpoint.py
     python newton_divided_diff.py
+    python fixed_point.py
 ## Kết quả mẫu
 
 Giải x³ - x - 2 = 0, nghiệm khoảng 1.521380:
