@@ -22,6 +22,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
 - Quy tắc điểm giữa tính tích phân (`midpoint.py`)
 - Nội suy Newton sai phân chia (`newton_divided_diff.py`)
 - Phương pháp lặp điểm bất động (`fixed_point.py`)
+- Phương pháp Heun giải phương trình vi phân (`heun.py`)
 ## Cách chạy
 
     python bisection.py
@@ -41,6 +42,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
     python midpoint.py
     python newton_divided_diff.py
     python fixed_point.py
+    python heun.py
 ## Kết quả mẫu
 
 Giải x³ - x - 2 = 0, nghiệm khoảng 1.521380:
