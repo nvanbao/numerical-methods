@@ -25,6 +25,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
 - Phương pháp Heun giải phương trình vi phân (`heun.py`)
 - Phương pháp lũy thừa tìm trị riêng trội (`power_iteration.py`)
 - Đạo hàm số bằng sai phân trung tâm (`central_diff.py`)
+- Sơ đồ Horner tính giá trị đa thức (`horner.py`)
 ## Cách chạy
 
     python bisection.py
@@ -47,6 +48,7 @@ Các phương pháp số cài đặt bằng Python (môn Numerical Methods).
     python heun.py
     python power_iteration.py
     python central_diff.py
+    python horner.py
 ## Kết quả mẫu
 
 Giải x³ - x - 2 = 0, nghiệm khoảng 1.521380:
